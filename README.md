@@ -14,5 +14,5 @@ This is my personal portfolio website showcasing my skills, projects, and resume
 - CSS
 
 ## 🔹 Live Demo
-👉 [View Portfolio](https://your-username.github.io/My-portfolio)
+👉 [View Portfolio](https://github.com/Abinaya-M-R/My-portfolio)
 
