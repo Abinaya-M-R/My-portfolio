@@ -1,0 +1,25 @@
+body{
+    text-align: center;
+    background-color: #1E293B;
+    color: white;
+}
+h2 a:hover{
+  color: #F5AC59;
+}
+h2{
+  background: none;
+}
+a{
+  background: none;
+  text-decoration: none;
+  cursor: pointer;
+  color: white;
+}
+.line{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #113169;
+    
+}
